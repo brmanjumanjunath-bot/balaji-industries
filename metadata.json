@@ -1,0 +1,8 @@
+{
+  "name": "Balaji Industries Admin",
+  "description": "Modern admin panel for product, quotation, and order management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
